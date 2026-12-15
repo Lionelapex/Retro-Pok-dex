@@ -6,7 +6,7 @@ A nostalgic, retro-styled Pokédex web application that allows users to search a
 ![image](https://github.com/user-attachments/assets/dc985aa1-a9ea-4229-aac5-7fec01119760)
 
 
-## 🌟 Features
+##  Features
 
 - **Pokémon Search**: Search for any Pokémon by name or ID
 - **Retro Design**: Classic gaming-inspired user interface
@@ -19,11 +19,11 @@ A nostalgic, retro-styled Pokédex web application that allows users to search a
 - **Move Display**: View Pokémon moves
 - **Type Information**: Display Pokémon types with color coding
 
-## 🚀 Live Demo
+##  Live Demo
 
 Check out the live demo [here](https://lionelapex.github.io/Retro-Pok-dex/)
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - HTML5
 - CSS3
