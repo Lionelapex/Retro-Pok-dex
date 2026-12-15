@@ -1,4 +1,4 @@
-# 🎮 Retro Pokédex
+#  Retro Pokédex
 
 A nostalgic, retro-styled Pokédex web application that allows users to search and compare Pokémon with a classic gaming aesthetic.
 
